@@ -13,3 +13,5 @@ node_modules_YARN
 .flox/lib
 .flox/NPM_PREFIX
 .flox/NPM_CACHE
+
+.vera

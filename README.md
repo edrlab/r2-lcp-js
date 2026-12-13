@@ -1,3 +1,13 @@
+# DEPRECATION NOTICE
+
+___
+___
+
+This component is no longer actively maintained as a standalone code repository / NPM package. Instead, the source is integrated directy in the Thorium Desktop reader repository: https://github.com/edrlab/thorium-reader/tree/develop/src/r2-xxx-js
+
+___
+___
+
 # NodeJS / TypeScript Readium-2 "LCP" components
 
 NodeJS implementation (written in TypeScript) of LCP modules for the Readium2 architecture ( https://github.com/readium/architecture/ ).
