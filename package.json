@@ -1,6 +1,6 @@
 {
   "name": "r2-lcp-js",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "description": "Readium 2 LCP bits for NodeJS (TypeScript)",
   "keywords": [
     "readium",
@@ -51,7 +51,6 @@
     "r2-utils-js": "^1.0.44",
     "request": "^2.88.2",
     "ta-json-x": "^2.5.3",
-    "taze": "^21.3.0",
     "tslib": "^2.9.1",
     "urijs": "^1.19.11"
   },
@@ -76,6 +75,7 @@
     "mkdirp": "^3.0.1",
     "prettier": "^3.10.2",
     "rimraf": "^6.1.4",
+    "taze": "^21.3.0",
     "typescript": "^5.9.3"
   },
   "files": [
